@@ -8,4 +8,11 @@ import { Component } from '@angular/core';
   templateUrl: './features-page.component.html',
   styleUrls: ['./features-page.component.scss'],
 })
-export class FeaturesPageComponent {}
+export class FeaturesPageComponent {
+    scrollToTop(): void {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    }
+}
